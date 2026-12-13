@@ -1,0 +1,8 @@
+{
+  "short_name": "Little Lemon",
+  "name": "Little Lemon Restaurant Table Reservation App",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#495E57",
+  "background_color": "#FFFFFF"
+}

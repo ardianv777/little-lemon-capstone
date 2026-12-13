@@ -89,11 +89,11 @@ export function HeroVisual() {
         <ellipse cx="38" cy="42" rx="8" ry="4" fill="#4C8C4A" />
       </g>
       {/* Decorative Lemon & Herbs */}
-      <circle cx="340" cy="80" r="34" fill="#F4CE14" opacity="0.92" />
-      <path d="M340 46 Q356 32 372 46 Q356 60 340 46Z" fill="#749E66" />
+      <circle cx="362" cy="56" r="22" fill="#F4CE14" opacity="0.92" />
+      <path d="M362 34 Q374 24 385 34 Q374 44 362 34Z" fill="#749E66" />
       <text
         x="48"
-        y="92"
+        y="98"
         fill="#FBDABB"
         fontFamily="Karla, sans-serif"
         fontSize="16"
